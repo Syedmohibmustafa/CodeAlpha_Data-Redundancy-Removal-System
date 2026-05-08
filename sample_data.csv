@@ -1,0 +1,5 @@
+full_name,email,phone,source_id
+Alice Johnson,alice@demo.com,+1 555-0101,csv-A
+Alice Johnson,alice@demo.com,+1 555-0101,csv-B
+Bob Stone,bobdemo.com,551,csv-C
+Charlie Ray,charlie@example.com,+1 555-2222,csv-D
